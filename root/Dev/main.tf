@@ -1,0 +1,12 @@
+module"azurerm_resource_group"{
+    source="../../child/azurerm_resource_group"
+    rg-info=var.rg-info
+}
+module"azurerm_virtual_network"{
+    source="../../child/azurerm_virtual_network"
+    vnet-info=var.vnet-info
+}
+module"azurerm_subnet"{
+    source="../../child/azurerm_subnet"
+    snet-info=var.snet-info
+}
