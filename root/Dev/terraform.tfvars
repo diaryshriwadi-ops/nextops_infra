@@ -3,6 +3,10 @@ rg-info={
         name="rg-dev"
         location="east-us"
     }
+    RG2={
+        name="rg-prod"
+        location="east-us"
+    }
 }
 
 vnet-info={
